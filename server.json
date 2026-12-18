@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Optanik/optanik",
+  "title": "Optanik",
+  "description": "IT fleet management for AI: devices, patches, BitLocker keys, scripts, tickets and passwords",
+  "version": "1.0.0",
+  "websiteUrl": "https://app.optanik.com/mcp-guide",
+  "repository": {
+    "url": "https://github.com/Optanik/optanik-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://optanik.com/static/images/favicon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.optanik.com/mcp"
+    }
+  ]
+}

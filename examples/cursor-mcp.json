@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "optanik": {
+      "url": "https://app.optanik.com/mcp",
+      "headers": {
+        "Authorization": "Bearer opt_mcp_YOUR_KEY"
+      }
+    }
+  }
+}

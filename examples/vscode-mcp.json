@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "optanik-key",
+      "description": "Optanik MCP key (opt_mcp_...)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "optanik": {
+      "type": "http",
+      "url": "https://app.optanik.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:optanik-key}"
+      }
+    }
+  }
+}
